@@ -1,6 +1,6 @@
 {
   "name": "HoroNote Earth",
-  "short_name": "HoroNote",
+  "short_name": "HoroNote-Earth",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#000000",
