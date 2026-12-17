@@ -9,12 +9,12 @@
     {
       "src": "https://raw.githubusercontent.com/marrongrace/Horonote-Earth/main/Logo/HoroEarth_logo.jpg",
       "sizes": "192x192",
-      "type": "image/png"
+      "type": "image/jpg"
     },
     {
       "src": "https://raw.githubusercontent.com/marrongrace/Horonote-Earth/main/Logo/HoroEarth_logo.jpg",
       "sizes": "512x512",
-      "type": "image/png"
+      "type": "image/jpg"
     }
   ]
 }
