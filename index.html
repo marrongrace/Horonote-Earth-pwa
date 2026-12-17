@@ -4,14 +4,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <title>HoroNote</title>
-    
+
     <!-- PWA用マニフェストとアイコンの設定 -->
-    <link rel="manifest" href="manifest.json">
+    <link rel="manifest" href="./manifest.json">
     <meta name="theme-color" content="#000000">
+    <meta name="mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <link rel="apple-touch-icon" href="https://raw.githubusercontent.com/marrongrace/Horonote-Earth/main/Logo/HoroEarth_logo.jpg">
-    
+
     <style>
         html, body {
             margin: 0;
@@ -31,6 +32,6 @@
     </style>
 </head>
 <body>
-        <iframe src="https://horonote-earth.streamlit.app/></iframe>
+    <iframe src="https://horonote-earth.streamlit.app/" allow="clipboard-write"></iframe>
 </body>
 </html>
